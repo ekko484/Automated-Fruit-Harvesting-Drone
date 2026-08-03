@@ -1,0 +1,27 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Dataset Folders (Should not be uploaded to GitHub)
+Apple Retrain/
+Apple_dataset/
+counting/
+Custom_Fruit_Dataset/
+Guava Retrain/
+Guava_dataset/
+Mango Retrain/
+Mango_dataset/
+images/
+
+# Literature Review and Reference files
+literature review/
+pdf_text.txt
+pdf_text_utf8.txt
+report_text.txt
+
+# Temporary Word Files and System files
+~$*.docx
+.DS_Store
+Thumbs.db
+project

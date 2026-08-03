@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Apple', 'apple']
+
+roboflow:
+  workspace: droneharvesting
+  project: apple-desti-prk8w
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/droneharvesting/apple-desti-prk8w/dataset/1
